@@ -1,90 +1,96 @@
 # ATIFCAN ERGIN
-Istanbul, Turkey | atifcanergin@gmail.com | LinkedIn: https://www.linkedin.com/in/atifcanergin/ | GitHub: https://github.com/ozthemagician/
+**Senior Kotlin/JVM Backend Engineer | Distributed Systems, Kafka, gRPC, Cloud-Native on GCP and AWS**
+
+Istanbul, Türkiye | Remote | Open to contract or permanent roles | atifcanergin@gmail.com | LinkedIn: https://www.linkedin.com/in/atifcanergin/ | GitHub: https://github.com/ozthemagician/
 
 ## SUMMARY
-Senior Software Engineer with extensive experience in distributed systems, microservices, and cloud-native architecture. Specialized in JVM languages (Java, Kotlin, Groovy) with expertise in Python. Proven track record in leading engineering teams, implementing event-driven architectures, and modernizing legacy systems. Skilled in containerization (Docker, Kubernetes) and cloud platforms (AWS, GCP).
+Software engineer with 16 years on the JVM. I've worked as a software architect, technical lead and system designer, and I still write production code. My depth is in distributed backend systems: event-driven microservices, gRPC and Kafka, and cloud-native services on Kubernetes, GCP and AWS, mostly in Java and, in recent years, Kotlin. I've worked in e-commerce, fintech, loyalty, betting and insurance. Most recently I worked on a large e-commerce search platform in Germany.
+
+I run my own company, Oz Microsystems, and work remotely from Istanbul. I'm open to senior or lead roles, either as a contractor through Oz Microsystems or as a permanent employee. I work in English.
 
 ## TECHNICAL SKILLS
-- **Languages**: Kotlin, Java, Groovy, Python, SQL, PL/SQL
-- **Frameworks**: Spring Boot, Spring Cloud, Kotlin Coroutines, Ktor, Spring Reactor, GraphQL
-- **Cloud & Infrastructure**: Docker, Kubernetes, GCP, AWS, OpenShift
-- **Messaging & Event-Driven**: Apache Kafka, RabbitMQ, Spring Cloud Stream
-- **Database**: Oracle, MongoDB, Google BigTable, PostgreSQL, Relational Database Systems
+- **Core**: Kotlin, Distributed Systems, Apache Kafka, gRPC, Google Cloud Platform (GCP)
+- **Languages**: Kotlin, Java, Groovy, SQL, PL/SQL
+- **Frameworks**: Ktor, Kotlin Coroutines, Spring Boot, Spring Cloud, Spring Reactor, GraphQL
+- **Cloud & Infrastructure**: Kubernetes, GKE, Docker, Amazon Web Services (AWS), OpenShift
+- **Messaging & Event-Driven**: Apache Kafka, RabbitMQ, Spring Cloud Stream, Google Pub/Sub, Event-Driven Architecture
+- **Databases**: PostgreSQL, Google Bigtable, MongoDB, Oracle
+- **Architecture**: Microservices, Software Solution Architecture, System Design, REST APIs, Reactive APIs, Stream Processing
 - **Security**: Spring Security, OAuth2
-- **Other**: Agile Methodologies (Scrum, Kanban), TDD, CI/CD, Microservices, REST APIs, Reactive APIs, Stream Processing
+- **Practices**: Test-Driven Development (TDD), CI/CD, Agile (Scrum, Kanban)
 
 ## PROFESSIONAL EXPERIENCE
 
 ### Senior Software Engineer
-**Fashion Digital (Peek & Cloppenburg)** | Contract | Aug 2023 - Present
-- Develop distributed search microservices using Kotlin and modern cloud-native technologies
-- Implement high-performance service-to-service communication systems through gRPC
-- Optimize search functionality through integration with external search providers
-- Build scalable data processing systems with Kafka streams
-- Enhance resilient, maintainable systems powering e-commerce search experiences across multiple international markets
-- Implement sophisticated features including faceted search, multi-tenant support, and product indexing
-- Lead modernization efforts to transform legacy systems into cloud-native services
-- Provide mentorship and code reviews to maintain engineering excellence
-- **Technologies**: Kotlin, Kotlin Coroutines, gRPC, Ktor, Docker, Kubernetes, GCP(GKE, Pub/Sub, BigQuery, BigTable), Apache Kafka, Distributed Search Systems
+**Fashion Digital (Peek & Cloppenburg)** | Contract through Oz Microsystems | Remote | Aug 2023 - Dec 2026
+- Worked on the product search platform for Peek & Cloppenburg's e-commerce sites in several international markets
+- Built distributed search microservices in Kotlin (Ktor, coroutines) on GCP and GKE
+- Used gRPC for service-to-service communication
+- Built Kafka streams for product data processing and indexing
+- Integrated external search providers and built faceted search and multi-tenant support
+- Led modernization of legacy systems into cloud-native services
+- Mentored engineers and did code reviews
+- **Technologies**: Kotlin, Kotlin Coroutines, Ktor, gRPC, Apache Kafka, PostgreSQL, Google Bigtable, Docker, Kubernetes, GCP (GKE, Pub/Sub, BigQuery)
+
+### Senior Backend Engineer
+**Mox Bank** | Contract | Remote | Jan 2023 - Jul 2023
+- Backend engineering on a digital banking platform in Hong Kong
+- Built event-driven microservices in Kotlin and Spring Boot, running on Kubernetes in AWS
+- Worked in agile teams and contributed to code reviews
+- **Technologies**: Kotlin, Spring Boot, Spring Cloud, Spring Security, OpenAPI, GraphQL, Apache Kafka, Apache Airflow, Docker, Kubernetes, AWS
 
 ### Senior Software Engineer
-**Mox Bank** | Contract | Jan 2023 - July 2023
-- Developed event-driven microservices for a digital bank in Hong Kong
-- Implemented new features using Spring Boot and Kotlin
-- Collaborated in agile teams to deliver high-quality financial services
-- Contributed to code reviews and maintaining system quality
-- **Technologies**: Spring Boot, Kotlin, OpenAPI, GraphQL, Spring Security, Spring Cloud, Docker, Kubernetes, AWS, Apache Kafka, Apache Airflow
+**Doğuş Teknoloji** | Contract | Jun 2020 - Jan 2023
+- Architected and built event-driven, cloud-native backend systems for Doğuş Teknoloji's white-label loyalty systems
+- Led and mentored a 12-member agile team
+- Re-architected legacy systems and delivered new business requirements
+- Mentored 3 additional teams on modern software architecture standards
+- **Technologies**: Kotlin (Coroutines), Spring Boot, Spring Reactor, Reactive APIs, GraphQL, Spring Security, Spring Cloud, Apache Kafka, Docker, Kubernetes, GCP
 
-### Senior Software Engineer
-**Dogus Technology** | Contract | Jun 2020 - Jan 2023
-- Architected and developed event-driven, cloud-native backend systems for a mobile fintech & loyalty application
-- Led and mentored a 12-member agile team to deliver high-quality products
-- Re-architected legacy systems and implemented new business requirements
-- Mentored 3 additional teams to align with modern software architecture standards
-- Fostered an engineering culture promoting autonomy, proactivity, and continuous improvement
-- **Technologies**: Spring Boot, Kotlin (Coroutines), Spring Reactor, Reactive APIs, GraphQL, Spring Security, Spring Cloud, Docker, Kubernetes, GCP, Apache Kafka
+### Senior Consultant
+**Doğuş Teknoloji** | Contract | Apr 2019 - Jul 2019
+- Led development of a cloud-native application, built with agile practices and TDD
+- **Technologies**: Java 11, Spring Boot, Spring Cloud, GCP (GKE, Cloud Functions, Pub/Sub), Docker, Kubernetes, JUnit, Mockito
 
-### Senior Software Engineer
-**Dogus Technology** | Contract | Apr 2019 - Jul 2019
-- Led development of a cloud-native application using agile practices and TDD
-- Implemented solutions using Google Cloud Platform and Kubernetes
-- **Technologies**: Spring Boot, Java 11, Docker, Kubernetes, GCP, Spring Cloud
-
-### Senior Software Engineer
-**Dogus Technology** | Contract | Mar 2018 - Dec 2018
-- Designed and implemented event-driven microservices and APIs
+### Senior Software Consultant
+**Doğuş Teknoloji** | Contract | Mar 2018 - Dec 2018
+- Designed and built event-driven microservices and APIs in Java
 - Re-architected legacy .NET services into an event-driven Java platform
-- **Technologies**: Spring Boot, Java 11, Docker, Kubernetes, OpenShift, Spring Cloud, RabbitMQ
+- **Technologies**: Java, Spring Boot, Spring Cloud, RabbitMQ, Docker, Kubernetes, OpenShift
 
 ### Lead Software Developer / Architect
 **Bilyoner** | Nov 2016 - Jan 2018
-- Architected and implemented microservice architecture using Spring Cloud on Kubernetes
-- Led an 8-member agile team in re-engineering legacy monolith backend
-- Applied strangler pattern to migrate from monolith to microservices
-- **Technologies**: Spring Boot, Java 8, Docker, Kubernetes, OpenShift, Spring Cloud
+- Designed and built a microservice architecture with Spring Cloud and Netflix OSS on Kubernetes (OpenShift)
+- Led an 8-member agile team in re-engineering a legacy monolith backend
+- Applied the strangler pattern to migrate from the monolith to microservices
+- **Technologies**: Java 8, Spring Boot, Spring Cloud, Netflix OSS, Docker, Kubernetes, OpenShift
+
+### Founder & Principal Engineer
+**Oz Microsystems** | Nov 2015 - Present
+- My own software consulting company. I deliver software engineering and architecture contracts for clients in Germany and Türkiye through it, including Fashion Digital, Doğuş Teknoloji and Bilyoner
 
 ### Senior Software Engineer
 **Innova** | Nov 2014 - Nov 2015
-- Developed backend services based on Spring Framework, JPA, and RDBMS
+- Developed backend services based on Spring Framework, JPA and relational databases
 - **Technologies**: Spring Framework, REST, Jasper Reports
 
 ### Senior Java Developer
 **Anadolu Sigorta** | Dec 2013 - Oct 2014
-- Worked on Alternative Distribution Channels and Customer Relationship Management
-- Integrated CRM software with insurance base through web services
+- Worked on alternative distribution channels and customer relationship management
+- Integrated CRM software with the insurance core system through web services
 - **Technologies**: JSF, RichFaces, Hibernate, EJB, Oracle 11g
 
 ### Java Developer
 **Aksigorta** | Nov 2012 - Dec 2013
-- Developed scheduled backoffice jobs and batch processes for Bancassurance business integration
-- Implemented presentation, service, and data layers
-- **Technologies**: Seam Framework, IceFaces, Hibernate, Spring IOC, Spring AOP, Oracle 11g
+- Developed scheduled back-office jobs and batch processes for bancassurance integration
+- Implemented presentation, service and data layers
+- **Technologies**: Seam Framework, IceFaces, Hibernate, Spring IoC, Spring AOP, Oracle 11g
 
 ### Java Developer
 **Metaform** | Jul 2010 - Sep 2012
-- Developed web applications using Java, Spring, and Hibernate
-- Created mobile applications using jQuery mobile, Spring, and Java
-- Implemented geospatial web solutions with Google Maps API
+- Developed web applications using Java, Spring and Hibernate
+- Created mobile applications using jQuery Mobile, Spring and Java
+- Implemented geospatial web solutions with the Google Maps API
 - **Technologies**: Spring MVC, Hibernate, Web Services
 
 ## EDUCATION
@@ -107,4 +113,3 @@ METU Continuous Education Center, Ankara, Turkey | 2010
 
 ## VALUES
 Passionate about animal welfare, gender neutrality, environmental sustainability, civil rights, and social activism.
-
